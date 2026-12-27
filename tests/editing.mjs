@@ -57,8 +57,10 @@ export async function checkEditing(page) {
   // Tab into Height before the layout refresh. Typing must replace the
   // selected measurement, never prepend digits to the previous value.
   await fill("width", "1492")
+  const oldHeight = await field("height").elementHandle()
   await page.keyboard.press("Tab")
-  await page.waitForFunction(() => !document.querySelector('[data-action="undo"]').disabled)
+  await page.waitForFunction((node) => !node.isConnected, oldHeight)
+  await oldHeight.dispose()
   assert.equal(await page.evaluate(() => document.activeElement.dataset.field), "height")
   await page.keyboard.type("900")
   assert.equal(await field("height").inputValue(), "900")

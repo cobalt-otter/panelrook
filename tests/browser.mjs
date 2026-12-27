@@ -94,9 +94,17 @@ try {
   await scan()
   await action("front")
   async function dragPart(id, dx, dy) {
-    const grip = await q('.grip[data-id="' + id + '"]').boundingBox()
-    const cx = grip.x + grip.width / 2,
-      cy = grip.y + grip.height / 2
+    // ResizeObserver may replace the SVG after a view change. Hover waits
+    // for a visible, stable target. Read its center in the same DOM turn.
+    const grip = q('.grip[data-id="' + id + '"]')
+    await grip.hover()
+    const { cx, cy, hit } = await grip.evaluate((node) => {
+      const box = node.getBoundingClientRect()
+      const cx = box.x + box.width / 2
+      const cy = box.y + box.height / 2
+      return { cx, cy, hit: document.elementFromPoint(cx, cy)?.closest(".grip") === node }
+    })
+    assert.ok(hit, "Expected a draggable handle for " + id)
     await page.mouse.move(cx, cy)
     await page.mouse.down()
     await page.mouse.move(cx + dx, cy + dy, { steps: 5 })
