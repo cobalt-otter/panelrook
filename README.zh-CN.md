@@ -2,7 +2,7 @@
 
 **设计柜体，从装配图追踪每一块板件在原板上的位置。**
 
-**[打开设计台](https://cobalt-otter.github.io/panelrook/)** · [下载离线版](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-0.1.0.html) · [示例工程与图纸](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-sideboard-example.zip) · [English](README.md) · [参与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
+**[打开设计台](https://cobalt-otter.github.io/panelrook/)** · [看分段演示](https://cobalt-otter.github.io/panelrook/tour/zh.html) · [下载离线版](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-0.1.0.html) · [示例工程与图纸](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-sideboard-example.zip) · [English](README.md) · [参与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
 
 PanelRook 是一款离线柜体与搁架设计工具。修改尺寸，在正视图中拖动层板，即可查看带标注的装配图、板件清单和矩形板材的分割顺序。正式版只有一个 HTML 文件，无需账号、后端或 CDN，无跟踪和广告。
 

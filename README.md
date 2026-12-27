@@ -2,7 +2,7 @@
 
 **Design a cabinet. Trace every panel from the assembly to the sheet.**
 
-**[Open the designer](https://cobalt-otter.github.io/panelrook/)** · [Offline HTML](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-0.1.0.html) · [Example project and plans](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-sideboard-example.zip) · [简体中文](README.zh-CN.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
+**[Open the designer](https://cobalt-otter.github.io/panelrook/)** · [Watch the quick tour](https://cobalt-otter.github.io/panelrook/tour/) · [Offline HTML](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-0.1.0.html) · [Example project and plans](https://github.com/cobalt-otter/panelrook/releases/latest/download/PanelRook-sideboard-example.zip) · [简体中文](README.zh-CN.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
 
 PanelRook is an offline cabinet and shelving designer. Edit the dimensions, drag shelves in the front elevation, then inspect a dimensioned assembly, a cut list and a sequence of rectangular sheet splits. The production app fits in one HTML file. No account, backend, tracking, ads or CDN.
 
